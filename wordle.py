@@ -1,7 +1,7 @@
 import random
 
-sonad = ["kevad", "laine", "paber", "kaste", "tuule", "koera", "õunad", "piima", "soola", "leiba", "juust", "metsa", "linde", "kivid"]
-salasona = random.choice(sonad)
+sõnad = ["kevad", "laine", "paber", "kaste", "tuule", "koera", "õunad", "piima", "soola", "leiba", "juust", "metsa", "linde", "kivid"]
+salasona = random.choice(sõnad)
 
 print("Wordle (5 tähte, 6 katset) O on õige,  on vales kohas, X on vale")
 
